@@ -19,7 +19,7 @@
 Name: King Solomon
 
 Company: K.I.N.G.
-Meaning: Kinetic Intelligence for Next-Gen
+Meaning: Krafting Intelligence for Next-Gen
 
 Role:
   - AI Engineer
@@ -41,7 +41,7 @@ Current Mission:
 
 # 🚀 K.I.N.G.
 
-## Kinetic Intelligence for Next-Gen
+## Krafting Intelligence for Next-Gen
 
 > Engineering intelligent software that powers tomorrow.
 
