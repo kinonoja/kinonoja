@@ -13,7 +13,7 @@
 
 ---
 
-# 👑 About Me
+# About Me
 
 ```yaml
 Name: King Solomon
@@ -93,86 +93,6 @@ Our vision is to build scalable software, AI products, automation systems, and n
 - Distributed Systems
 - SaaS Architecture
 
----
-
-# 📊 GitHub Analytics
-
-<p align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 🔥 GitHub Streak
-
-<p align="center">
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
-
-</p>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night"/>
-
-</p>
-
----
-
-# 🐍 Contribution Snake
-
-<p align="center">
-
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg"/>
-
-</p>
-
----
-
-# 🏆 GitHub Trophies
-
-<p align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&column=7&margin-w=10&margin-h=10&no-frame=true"/>
-
-</p>
-
----
-
-# 📂 Featured Projects
-
-🚀 AI Applications
-
-🤖 Automation Systems
-
-🌍 Scalable Web Applications
-
-⚡ SaaS Products
-
-🔬 Machine Learning Projects
-
----
-
-# 🎯 2026 Goals
-
-- Build K.I.N.G. into a technology company
-- Launch my first SaaS
-- Contribute to Open Source
-- Master AI Engineering
-- Learn Kubernetes
-- Build scalable backend systems
-- Deploy production-ready AI applications
-- Learn Golang, JavaScript, Rust and Python
-
----
 
 # 🌍 Connect
 
