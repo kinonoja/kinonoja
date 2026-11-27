@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# 🖥️ K.I.N.G
+#  K.I.N.G
 
 ### Founder of K.I.N.G. • AI Engineer • Creative Builder
 
