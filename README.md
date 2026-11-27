@@ -5,9 +5,9 @@
 
 ### Founder of K.I.N.G. • AI Engineer • Creative Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=AI+Engineer;Building+the+Future+with+AI;Go+Backend+Developer;Scalable+Systems+Architect;Founder+of+K.I.N.G.;Automation+Enthusiast" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Software+Developer;Building+Digital+Systems+with+AI;Python+Backend+Developer;Scalable+Systems+Architect;Automation+Enthusiast" />
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
+<img src="https://komarev.com/ghpvc/?username=KINONOJA&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
 
 </div>
 
@@ -22,9 +22,10 @@ Company: K.I.N.G.
 Meaning: Krafting Intelligence for Next-Gen
 
 Role:
-  - AI Engineer
-  - Software Engineer
+  - Aspiring Ai Engineer
+  - Software/Web Developer
   - Creative Builder
+  - Graphics Designer
 
 Passionate About:
   - Artificial Intelligence
@@ -36,18 +37,6 @@ Passionate About:
 Current Mission:
   Building technology that solves real-world problems.
 ```
-
----
-
-# 🚀 K.I.N.G.
-
-## Krafting Intelligence for Next-Gen
-
-> Engineering intelligent software that powers tomorrow.
-
-Our vision is to build scalable software, AI products, automation systems, and next-generation digital solutions that make technology more intelligent and accessible.
-
----
 
 # ⚙ Tech Stack
 
