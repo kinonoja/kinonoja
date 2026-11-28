@@ -3,8 +3,6 @@
 
 #  K.I.N.G
 
-### Founder of K.I.N.G. • AI Engineer • Creative Builder
-
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&pause=1000&color=00C8FF&center=true&vCenter=true&width=700&lines=Software+Developer;Building+Digital+Systems+with+AI;Python+Backend+Developer;Scalable+Systems+Architect;Automation+Enthusiast" />
 
 <img src="https://komarev.com/ghpvc/?username=KINONOJA&label=Profile+Views&color=0e75b6&style=for-the-badge"/>
